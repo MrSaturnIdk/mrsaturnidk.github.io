@@ -40,7 +40,6 @@ a {
 }
 noscript {
 	z-index: 999;
-	background-color: #F5BF60;
 }
 noscript h1, #loading-screen h1 {
 	position: absolute;
@@ -62,5 +61,4 @@ noscript h1, #loading-screen h1 {
 }
 #loading-screen {
 	z-index: 998;
-	background-color: #F5BF60;
 }
